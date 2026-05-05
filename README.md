@@ -128,13 +128,7 @@ The site is built as a fully static Next.js app deployed on Cloudflare Pages:
 
 ## 🤝 Contributing
 
-Have an idea for a new tool or an improvement? Open an [issue](https://github.com/sarkaramitabh300/ultimatepctools/issues) or submit a pull request.
-
----
-
-## 📄 License
-
-All tools are free to use. The source code is licensed under [MIT](LICENSE).
+Have feedback or a tool idea? Open an [issue](https://github.com/sarkaramitabh300/ultimatepctools/issues).
 
 ---
 
